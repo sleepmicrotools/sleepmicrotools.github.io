@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sleepmicrotools.github.io/sitemap.xml
+Sitemap: https://sleepmicrotools.github.io/sleep-micro-tools/sitemap.xml
